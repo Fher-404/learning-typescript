@@ -1,0 +1,21 @@
+let isDone = false;
+let isReady = true;
+let numero = 23;
+let numeroDecimal = 23.5;
+let numeroHexadecimal = 0xff;
+let numeroBinario = 0b1010;
+let numeroOctal = 0o744;
+let nombre = "Juan Pérez";
+let nulo = null;
+let indefinido = undefined;
+let vacio = undefined;
+let cualquierValor = 5;
+cualquierValor = "Ahora soy una cadena de texto";
+cualquierValor = true;
+let listaNumeros = [1, 2, 3, 4, 5];
+let listaCadenas = ["uno", "dos", "tres"];
+let listaMixta = [1, "dos", true, 4.5];
+let tupla;
+tupla = ["Hola", 42];
+export {};
+//# sourceMappingURL=tipos.js.map
